@@ -1,0 +1,318 @@
+PDF: sample_entomology_data.txt
+==================================================
+```json
+[
+  {
+    "Higher/Pollinator": "Andrena krigiana",
+    "Plant_Scientific_Name": "Krigia biflora",
+    "Plant_Common_Name": "two-flower dwarf dandelion",
+    "Interaction_Type": "collectsPollenOf",
+    "Geographic_Range": "Conn. to Fla., west to Minn., Okla. and Tex.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena krigiana",
+    "Plant_Scientific_Name": "K. virginia",
+    "Plant_Common_Name": "",
+    "Interaction_Type": "collectsPollenOf",
+    "Geographic_Range": "Conn. to Fla., west to Minn., Okla. and Tex.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena krigiana",
+    "Plant_Scientific_Name": "Cornus",
+    "Plant_Common_Name": "dogwood",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Conn. to Fla., west to Minn., Okla. and Tex.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena krigiana",
+    "Plant_Scientific_Name": "Hieraceum venosum",
+    "Plant_Common_Name": "",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Conn. to Fla., west to Minn., Okla. and Tex.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena krigiana",
+    "Plant_Scientific_Name": "Ranunculus acris",
+    "Plant_Common_Name": "meadow buttercup",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Conn. to Fla., west to Minn., Okla. and Tex.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena levipes",
+    "Plant_Scientific_Name": "Lasthenia chrysostoma",
+    "Plant_Common_Name": "goldfields",
+    "Interaction_Type": "collectsPollenOf",
+    "Geographic_Range": "Oreg., Calif.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena levipes",
+    "Plant_Scientific_Name": "Linanthus aureus",
+    "Plant_Common_Name": "flaxflower",
+    "Interaction_Type": "collectsPollenOf",
+    "Geographic_Range": "Oreg., Calif.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena levipes",
+    "Plant_Scientific_Name": "Arenaria",
+    "Plant_Common_Name": "sandwort",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Oreg., Calif.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena levipes",
+    "Plant_Scientific_Name": "Coreopsis bigelovii",
+    "Plant_Common_Name": "tickseed, coreopsis",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Oreg., Calif.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena levipes",
+    "Plant_Scientific_Name": "Cryptantha",
+    "Plant_Common_Name": "cryptantha, forget-me-not",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Oreg., Calif.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena levipes",
+    "Plant_Scientific_Name": "Gilia",
+    "Plant_Common_Name": "gilia, bird's-eye gilia",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Oreg., Calif.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena levipes",
+    "Plant_Scientific_Name": "Phacelia distans",
+    "Plant_Common_Name": "phacelia, scorpionweed",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Oreg., Calif.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena melliventris",
+    "Plant_Scientific_Name": "Aster tanacetifolium",
+    "Plant_Common_Name": "aster, starwort",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Kans. to Tex., Ariz.?",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena melliventris",
+    "Plant_Scientific_Name": "Coreopsis cardaminefolia",
+    "Plant_Common_Name": "tickseed, coreopsis",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Kans. to Tex., Ariz.?",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena melliventris",
+    "Plant_Scientific_Name": "Gaillardia pulchella",
+    "Plant_Common_Name": "blanket flower, gaillardia",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Kans. to Tex., Ariz.?",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena melliventris",
+    "Plant_Scientific_Name": "Monarda punctata",
+    "Plant_Common_Name": "bee balm, wild bergamot",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Kans. to Tex., Ariz.?",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena monticola",
+    "Plant_Scientific_Name": "Aster",
+    "Plant_Common_Name": "aster, starwort",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Ariz. (Chiricahua Mts.); Mexico (Chihuahua, Durango, Guanajuato and Mexico)",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena monticola",
+    "Plant_Scientific_Name": "Cirsium",
+    "Plant_Common_Name": "thistle",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Ariz. (Chiricahua Mts.); Mexico (Chihuahua, Durango, Guanajuato and Mexico)",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena monticola",
+    "Plant_Scientific_Name": "Heliopsis",
+    "Plant_Common_Name": "false sunflower, oxeye",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Ariz. (Chiricahua Mts.); Mexico (Chihuahua, Durango, Guanajuato and Mexico)",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena monticola",
+    "Plant_Scientific_Name": "Solidago",
+    "Plant_Common_Name": "goldenrod",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Ariz. (Chiricahua Mts.); Mexico (Chihuahua, Durango, Guanajuato and Mexico)",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena neomexicana",
+    "Plant_Scientific_Name": "Baileya pleniradiata",
+    "Plant_Common_Name": "desert marigold",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Ariz., N. Mex.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena neomexicana",
+    "Plant_Scientific_Name": "Erigeron",
+    "Plant_Common_Name": "fleabane",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Ariz., N. Mex.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena ofella",
+    "Plant_Scientific_Name": "Aplopappus gracilis",
+    "Plant_Common_Name": "goldenweed",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Tex., N. Mex., Ariz.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena ofella",
+    "Plant_Scientific_Name": "Chrysothamnus",
+    "Plant_Common_Name": "rabbitbrush",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Tex., N. Mex., Ariz.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena ofella",
+    "Plant_Scientific_Name": "Gutierrezia microcephala",
+    "Plant_Common_Name": "snakeweed, matchweed",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Tex., N. Mex., Ariz.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena ofella",
+    "Plant_Scientific_Name": "G. sarothrae",
+    "Plant_Common_Name": "snakeweed, matchweed",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Tex., N. Mex., Ariz.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena pecosana",
+    "Plant_Scientific_Name": "Grindelia",
+    "Plant_Common_Name": "gumweed",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",
+    "Specialization": "oligolege of Compositae"
+  },
+  {
+    "Higher/Pollinator": "Andrena pecosana",
+    "Plant_Scientific_Name": "Gutierrezia sarothrae",
+    "Plant_Common_Name": "snakeweed, matchweed",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",
+    "Specialization": "oligolege of Compositae"
+  },
+  {
+    "Higher/Pollinator": "Andrena pecosana",
+    "Plant_Scientific_Name": "Helianthus",
+    "Plant_Common_Name": "sunflower",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",
+    "Specialization": "oligolege of Compositae"
+  },
+  {
+    "Higher/Pollinator": "Andrena pecosana",
+    "Plant_Scientific_Name": "Heliopsis",
+    "Plant_Common_Name": "false sunflower, oxeye",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",
+    "Specialization": "oligolege of Compositae"
+  },
+  {
+    "Higher/Pollinator": "Andrena pecosana",
+    "Plant_Scientific_Name": "Viguiera annua",
+    "Plant_Common_Name": "goldeneye",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",
+    "Specialization": "oligolege of Compositae"
+  },
+  {
+    "Higher/Pollinator": "Panurgus pectidis",
+    "Plant_Scientific_Name": "Pectis papposa",
+    "Plant_Common_Name": "chinchweed",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "N. Mex., Tex.",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena perpunctata",
+    "Plant_Scientific_Name": "Heterotheca subavxillaris",
+    "Plant_Common_Name": "camphorweed",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Ariz. (Chiricahua Mts.); Mexico (Guerrero, Mexico and Morelos)",
+    "Specialization": ""
+  },
+  {
+    "Higher/Pollinator": "Andrena placata",
+    "Plant_Scientific_Name": "Solidago",
+    "Plant_Common_Name": "goldenrod",
+    "Interaction_Type": "collectsPollenOf",
+    "Geographic_Range": "Que. and Ont., south to N. C. west to Minn. and III.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena placata",
+    "Plant_Scientific_Name": "Aster lateriflorum",
+    "Plant_Common_Name": "aster, starwort",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Que. and Ont., south to N. C. west to Minn. and III.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena placata",
+    "Plant_Scientific_Name": "A. macrophyllum",
+    "Plant_Common_Name": "aster, starwort",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Que. and Ont., south to N. C. west to Minn. and III.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena placata",
+    "Plant_Scientific_Name": "Eupatorium serotinum",
+    "Plant_Common_Name": "joe-pye weed, boneset",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Que. and Ont., south to N. C. west to Minn. and III.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena placata",
+    "Plant_Scientific_Name": "Fagopyrum esculentum",
+    "Plant_Common_Name": "buckwheat",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Que. and Ont., south to N. C. west to Minn. and III.",
+    "Specialization": "Oligolege"
+  },
+  {
+    "Higher/Pollinator": "Andrena reflexa",
+    "Plant_Scientific_Name": "Crotalaria longirostrata",
+    "Plant_Common_Name": "rattlebox",
+    "Interaction_Type": "visitsFlowersOf",
+    "Geographic_Range": "Tex.; Mexico (Chihuahua, Jalisco and Michoacan)",
+    "Specialization": ""
+  }
+]
+```

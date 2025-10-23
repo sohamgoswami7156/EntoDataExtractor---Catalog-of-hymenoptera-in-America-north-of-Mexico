@@ -1,0 +1,40 @@
+Higher/Pollinator,Plant_Scientific_Name,Plant_Common_Name,Interaction_Type,Geographic_Range,Specialization
+Andrena krigiana,Krigia biflora,two-flower dwarf dandelion,collectsPollenOf,"Conn. to Fla., west to Minn., Okla. and Tex.",Oligolege
+Andrena krigiana,K. virginia,,collectsPollenOf,"Conn. to Fla., west to Minn., Okla. and Tex.",Oligolege
+Andrena krigiana,Cornus,dogwood,visitsFlowersOf,"Conn. to Fla., west to Minn., Okla. and Tex.",Oligolege
+Andrena krigiana,Hieraceum venosum,,visitsFlowersOf,"Conn. to Fla., west to Minn., Okla. and Tex.",Oligolege
+Andrena krigiana,Ranunculus acris,meadow buttercup,visitsFlowersOf,"Conn. to Fla., west to Minn., Okla. and Tex.",Oligolege
+Andrena levipes,Lasthenia chrysostoma,goldfields,collectsPollenOf,"Oreg., Calif.",—
+Andrena levipes,Linanthus aureus,flaxflower,collectsPollenOf,"Oreg., Calif.",—
+Andrena levipes,Arenaria,sandwort,visitsFlowersOf,"Oreg., Calif.",—
+Andrena levipes,Coreopsis bigelovii,"tickseed, coreopsis",visitsFlowersOf,"Oreg., Calif.",—
+Andrena levipes,Cryptantha,"cryptantha, forget-me-not",visitsFlowersOf,"Oreg., Calif.",—
+Andrena levipes,Gilia,"gilia, bird's-eye gilia",visitsFlowersOf,"Oreg., Calif.",—
+Andrena levipes,Phacelia distans,"phacelia, scorpionweed",visitsFlowersOf,"Oreg., Calif.",—
+Andrena melliventris,Aster tanacetifolium,"aster, starwort",visitsFlowersOf,"Kans. to Tex., Ariz.?",—
+Andrena melliventris,Coreopsis cardaminefolia,"tickseed, coreopsis",visitsFlowersOf,"Kans. to Tex., Ariz.?",—
+Andrena melliventris,Gaillardia pulchella,"blanket flower, gaillardia",visitsFlowersOf,"Kans. to Tex., Ariz.?",—
+Andrena melliventris,Monarda punctata,"bee balm, wild bergamot",visitsFlowersOf,"Kans. to Tex., Ariz.?",—
+Andrena monticola,Aster,"aster, starwort",visitsFlowersOf,"Ariz. (Chiricahua Mts.); Mexico (Chihuahua, Durango, Guanajuato and Mexico)",—
+Andrena monticola,Cirsium,thistle,visitsFlowersOf,"Ariz. (Chiricahua Mts.); Mexico (Chihuahua, Durango, Guanajuato and Mexico)",—
+Andrena monticola,Heliopsis,"false sunflower, oxeye",visitsFlowersOf,"Ariz. (Chiricahua Mts.); Mexico (Chihuahua, Durango, Guanajuato and Mexico)",—
+Andrena monticola,Solidago,goldenrod,visitsFlowersOf,"Ariz. (Chiricahua Mts.); Mexico (Chihuahua, Durango, Guanajuato and Mexico)",—
+Andrena neomexicana,Baileya pleniradiata,desert marigold,visitsFlowersOf,"Ariz., N. Mex.",—
+Andrena neomexicana,Erigeron,fleabane,visitsFlowersOf,"Ariz., N. Mex.",—
+Andrena ofella,Aplopappus gracilis,goldenweed,visitsFlowersOf,"Tex., N. Mex., Ariz.",—
+Andrena ofella,Chrysothamnus,rabbitbrush,visitsFlowersOf,"Tex., N. Mex., Ariz.",—
+Andrena ofella,Gutierrezia microcephala,"snakeweed, matchweed",visitsFlowersOf,"Tex., N. Mex., Ariz.",—
+Andrena ofella,G. sarothrae,"snakeweed, matchweed",visitsFlowersOf,"Tex., N. Mex., Ariz.",—
+Andrena pecosana,Grindelia,gumweed,visitsFlowersOf,"N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",oligolege of Compositae
+Andrena pecosana,Gutierrezia sarothrae,"snakeweed, matchweed",visitsFlowersOf,"N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",oligolege of Compositae
+Andrena pecosana,Helianthus,sunflower,visitsFlowersOf,"N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",oligolege of Compositae
+Andrena pecosana,Heliopsis,"false sunflower, oxeye",visitsFlowersOf,"N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",oligolege of Compositae
+Andrena pecosana,Viguiera annua,goldeneye,visitsFlowersOf,"N. Mex., Colo., Utah, Ariz.; Mexico (Chihuahua, Hidalgo, Jalisco and Zacatecas)",oligolege of Compositae
+Panurgus pectidis,Pectis papposa,chinchweed,visitsFlowersOf,"N. Mex., Tex.",—
+Andrena perpunctata,Heterotheca subavxillaris,camphorweed,visitsFlowersOf,"Ariz. (Chiricahua Mts.); Mexico (Guerrero, Mexico and Morelos)",—
+Andrena placata,Solidago,goldenrod,collectsPollenOf,"Que. and Ont., south to N. C. west to Minn. and III.",Oligolege
+Andrena placata,Aster lateriflorum,"aster, starwort",visitsFlowersOf,"Que. and Ont., south to N. C. west to Minn. and III.",Oligolege
+Andrena placata,A. macrophyllum,"aster, starwort",visitsFlowersOf,"Que. and Ont., south to N. C. west to Minn. and III.",Oligolege
+Andrena placata,Eupatorium serotinum,"joe-pye weed, boneset",visitsFlowersOf,"Que. and Ont., south to N. C. west to Minn. and III.",Oligolege
+Andrena placata,Fagopyrum esculentum,buckwheat,visitsFlowersOf,"Que. and Ont., south to N. C. west to Minn. and III.",Oligolege
+Andrena reflexa,Crotalaria longirostrata,rattlebox,visitsFlowersOf,"Tex.; Mexico (Chihuahua, Jalisco and Michoacan)",—

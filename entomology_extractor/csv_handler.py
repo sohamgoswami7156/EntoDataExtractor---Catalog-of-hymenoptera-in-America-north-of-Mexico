@@ -59,7 +59,8 @@ class CSVOutputHandler:
                     value = str(value).strip()
                 
                 # Replace empty strings with dash for better readability
-                if value == "":
+                # But keep Plant_Common_Name as empty if no common name is available
+                if value == "" and key != "Plant_Common_Name":
                     value = "—"
                 
                 cleaned_record[key] = value
